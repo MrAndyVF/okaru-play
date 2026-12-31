@@ -754,7 +754,7 @@ namespace okaru::player {
     if (m_files.empty()) {
       cover->addChild(
           ui::glyph(
-              {.glyph = "movie", .glyphSize = 72.0F * scale, .color = colorSpecFromRole(ColorRole::OnSurfaceVariant)}
+              {.glyph = "movie", .glyphSize = 64.0F * scale, .color = colorSpecFromRole(ColorRole::OnSurfaceVariant)}
           )
       );
       cover->addChild(

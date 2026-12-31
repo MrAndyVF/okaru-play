@@ -2,6 +2,18 @@
 
 Each version has an English and a Spanish section. / Cada versión tiene una sección en inglés y otra en español.
 
+## [1.0.3] - 2026-12-31
+
+### English
+
+#### Changes
+- The icon of an empty player is slightly smaller, the same size as in the other apps.
+
+### Español
+
+#### Cambios
+- El icono del reproductor vacío es un poco más pequeño, del mismo tamaño que en las demás apps.
+
 ## [1.0.2] - 2026-11-22
 
 ### English
